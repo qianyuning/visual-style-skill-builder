@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visual Style Skill Builder v1.0"
+  short_description: "把难以描述的视觉风格整理为可测试、可发布的生成 Skill"
+  default_prompt: "Use $visual-style-skill-builder to analyze my visual references, confirm the task, build and test the style system, then prepare a release-ready image-generation Skill."
