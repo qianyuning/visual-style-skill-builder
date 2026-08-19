@@ -3,7 +3,7 @@ name: visual-style-skill-builder
 description: Extract an evidence-backed visual generation system from paired source-to-style images, unpaired style references, or mixed image sets; confirm the user's real task contract; build and calibrate a reusable ImageGen Skill; and prepare a clean public-release package. Use when a user wants to turn a recurring visual style into explicit render rules, dedicated risk-control engines, a constrained Variation Engine, a four-paragraph prompt compiler, reference-image policy, Anti-Identity, measurable quality gates, and a publishable target Skill. Do not use for one-off image imitation, ordinary prompt writing, or copying a single artwork.
 ---
 
-# Visual Style Skill Builder v1.0
+# Visual Style Skill Builder
 
 Convert visual evidence into a reusable image-generation Skill whose fixed grammar survives subject changes and whose variations remain evidence-supported. Keep source evidence, runtime rules, calibration history, and public-release files in separate layers.
 
